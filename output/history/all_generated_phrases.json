@@ -26231,7 +26231,399 @@
       "transliteration": "JA-ga pi-KI-ran-mu SE-per-ti i-tu PEN-ting.",
       "category": "Wisdom",
       "generated_at": "2026-12-03T12:04:58.644892"
+    },
+    {
+      "english": "How do I use the rowing handles?",
+      "indonesian": "Bagaimana cara memakai pegangan rowing ini?",
+      "transliteration": "BAgaimana CARA MEMakai PEgang an ROWing ini?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Can you show me the lat pulldown?",
+      "indonesian": "Bisa tunjukkan cara melakukan lat pulldown?",
+      "transliteration": "BISA tunjukkan CARA melaKukan LAT PULldown?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Is there a sauna after workout?",
+      "indonesian": "Ada sauna setelah latihan, ya?",
+      "transliteration": "A DA SAU na seTELAH laTIhan, ya?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "What’s a good stretch for calves?",
+      "indonesian": "Peregangan apa yang bagus untuk betis?",
+      "transliteration": "peREng anGAN apa yang BAGUS unTUK BEtis?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Can I get a form check here?",
+      "indonesian": "Bisa cek gerakan saya di sini?",
+      "transliteration": "BISA CE K GERAkan saya di SIni?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Do you offer classes for beginners?",
+      "indonesian": "Apakah ada kelas untuk pemula?",
+      "transliteration": "ApaKAH aDA KELAS unTUK peMULa?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’m ready for my cardio warm-up.",
+      "indonesian": "Saya siap untuk pemanasan kardio.",
+      "transliteration": "saya SIAP unTUK peMANasan KARdio.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Hey, how do you prefer greetings?",
+      "indonesian": "Hei, Anda lebih suka menyapa bagaimana?",
+      "transliteration": "Hei, Anda LEbih suKA MEnyA_pa baGai maNA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Hi, I’m new here, by the way.",
+      "indonesian": "Halo, saya baru pindah ke sini, ya.",
+      "transliteration": "HaLO, saYA baRU pinDAH ke SIni, ya.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Nice meeting you, I’m really glad.",
+      "indonesian": "Senang bertemu Anda, saya benar-benar senang.",
+      "transliteration": "SE-nang ber-temu AnDA, saYA be-NAR-be-NAR se-nang.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Where are you from originally?",
+      "indonesian": "Asal Anda dari mana, dulu?",
+      "transliteration": "A-sal AnDA da-ri maNA, du-lu?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "What’s your name, sorry, quickly?",
+      "indonesian": "Maaf, nama Anda siapa ya, cepat saja?",
+      "transliteration": "Maaf, naMA AnDA siA pa ya, cePAT saJA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Can we talk for a minute, please?",
+      "indonesian": "Boleh ngobrol sebentar, ya?",
+      "transliteration": "Bo-leh nGO-brol se-ben-tar, ya?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’ve heard great things about you.",
+      "indonesian": "Saya dengar Anda luar biasa.",
+      "transliteration": "SaYA dengar AnDA luAR biASA.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I keep going, even without results yet.",
+      "indonesian": "Aku terus jalan, walau hasilnya belum ada.",
+      "transliteration": "Aku TERUS jaLAN, WAlau HAsilnya BElum ada.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Try again, faster than your excuses.",
+      "indonesian": "Coba lagi, lebih cepat daripada alasanmu.",
+      "transliteration": "COba laGI, LEbih cepat daRIpa pada alaSANmu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I set a timer and start anyway.",
+      "indonesian": "Aku pasang timer, lalu mulai juga.",
+      "transliteration": "Aku paSANG tiMER, lalu MUlai juga.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "When it breaks, I rebuild my rhythm.",
+      "indonesian": "Kalau berantakan, aku bangun ulang iramanya.",
+      "transliteration": "KaLau beRANtaKAn, aku BANgun uLANG IraMA-nya.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I ask for help, then try again.",
+      "indonesian": "Aku minta bantuan, lalu mencoba lagi.",
+      "transliteration": "Aku MINta baNtuAN, lalu coBA laGI.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I do it scared, not after I’m ready.",
+      "indonesian": "Aku melakukannya saat takut, bukan saat siap.",
+      "transliteration": "Aku meLAkukannya saAT taKUT, buKAN saAT siap.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I win small fights, every single day.",
+      "indonesian": "Aku menang melawan hal-hal kecil setiap hari.",
+      "transliteration": "Aku MENang meLAWAn hal-hal keCIL seTIAp HAri.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Commit to five minutes, right now.",
+      "indonesian": "Komit dulu lima menit, sekarang juga.",
+      "transliteration": "ko-mit dulu LI MA me-nit, SE-KA-RANG ju-ga",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Say it out loud, I will.",
+      "indonesian": "Ucapkan keras, Aku bisa, aku mulai.",
+      "transliteration": "u-cap-kan KE-RAS, aku BI-sa, aku MU-lai",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Swap excuses for one simple step.",
+      "indonesian": "Tukar alasan dengan satu langkah kecil.",
+      "transliteration": "TU-kar a-la-san de-ngan sa-tu LANG-kah KE-CIL",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Let discomfort teach you something new.",
+      "indonesian": "Biarkan rasa tidak nyaman mengajarimu hal baru.",
+      "transliteration": "BI-ar-kan ra-sa ti-dak nya-man menga-jar-i-mu hal BA-RU",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Keep it light, start with a win.",
+      "indonesian": "Buat ringan dulu, mulai dari kemenangan kecil.",
+      "transliteration": "buat RI-ngan du-lu, mu-lai dari ke-me-nang-an KE-CIL",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "If you stumble, reset and continue.",
+      "indonesian": "Kalau kamu tersandung, bereskan, lalu lanjut.",
+      "transliteration": "ka-lau ka-mu ter-san-dung, be-re-skan, lalu LAN-jut",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Make a tiny list, then begin.",
+      "indonesian": "Buat daftar kecil dulu, lalu mulai.",
+      "transliteration": "buat DAFT-ar ke-CIL du-lu, lalu MU-LAI",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Is there a discount for students?",
+      "indonesian": "Apa ada diskon untuk pelajar, ya?",
+      "transliteration": "A pa a da DIS kon un tuk pe la jar ya",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Can I use my monthly pass here?",
+      "indonesian": "Bisa pakai tiket bulanan di sini?",
+      "transliteration": "BIS a PA kai TIK et BU la nan di SI ni",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Where do I validate my ticket?",
+      "indonesian": "Di mana saya harus memvalidasi tiket?",
+      "transliteration": "Di MA na sa ya HAR us mem VA li da si TIK et",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Do I need to transfer to reach downtown?",
+      "indonesian": "Harus pindah dulu supaya sampai pusat kota?",
+      "transliteration": "HAR us PIN dah DU lu su pa ya sam pai PUS at KO ta",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Which line should I take for Central Station?",
+      "indonesian": "Naik jalur yang mana untuk Stasiun Pusat?",
+      "transliteration": "NA ik JU r ul yang ma NA un tuk STA si un PUS at",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "How long is the trip in minutes?",
+      "indonesian": "Perkiraan perjalanannya berapa menit?",
+      "transliteration": "Per ki ra an per JA lan an nya BE ra pa MEN it",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Is this the right bus for my stop?",
+      "indonesian": "Ini bus yang benar untuk halte saya?",
+      "transliteration": "I ni BUS yang BEN ar un tuk HA te sa ya",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Let’s set a start time",
+      "indonesian": "Ayo kita tentukan jam mulai",
+      "transliteration": "AYO kita tENtuKAN jam MULAi",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’m checking availability for Friday",
+      "indonesian": "Saya cek ketersediaan untuk hari Jumat",
+      "transliteration": "SAya cek keTERSediaan unTUK hari JUmat",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "We should decide the location first",
+      "indonesian": "Kita tentukan dulu lokasinya",
+      "transliteration": "KIta tenTUkan DUlu LOka sinya",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Can we plan around traffic?",
+      "indonesian": "Bisa kita susun rencana menghindari macet",
+      "transliteration": "BI sa ki ta susun RENca na menGHIn dari maCET",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Let’s pick a backup meeting time",
+      "indonesian": "Mari tentukan waktu rapat cadangan",
+      "transliteration": "MAri tenTUkan WAKtu raPAT caDANGan",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’ll call to confirm the venue",
+      "indonesian": "Saya akan menelepon untuk mengonfirmasi tempatnya",
+      "transliteration": "SAya aKAN meNElepon unTUK mengONfirmasi TEMpa tnya",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Do we have a clear timeline?",
+      "indonesian": "Apa kita punya timeline yang jelas",
+      "transliteration": "APA ki ta puNya TIMeli ne yang JElas",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’m tense before I speak",
+      "indonesian": "Aku tegang sebelum aku bicara,",
+      "transliteration": "AKU tegang SEBELUM aku BICARA,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "That comment made me hurt",
+      "indonesian": "Komentar itu bikin aku sakit hati.",
+      "transliteration": "KOmentar itu biKIN aku saKit HAti.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I feel relieved it’s over",
+      "indonesian": "Aku lega karena ini sudah selesai.",
+      "transliteration": "AKU LEGA kaREna ini SUDAH SELESAI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’m a little angry at myself",
+      "indonesian": "Aku sedikit marah pada diriku sendiri.",
+      "transliteration": "AKU SIkit maRAH paDA diRiku SENdiRI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’m trying not to panic",
+      "indonesian": "Aku berusaha untuk tidak panik.",
+      "transliteration": "AKU berUSAha unTUK tiDAK paNIK.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’m overwhelmed by everything",
+      "indonesian": "Aku kewalahan dengan semuanya.",
+      "transliteration": "AKU KEWALAan deNGAN seMUAnYA.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I can’t stop thinking about it",
+      "indonesian": "Aku nggak bisa berhenti memikirkan itu.",
+      "transliteration": "AKU NGgak biSA berHENti meMIkirkan iTU.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’m growing through discomfort, gently.",
+      "indonesian": "Saya tumbuh lewat rasa tidak nyaman, pelan-pelan.",
+      "transliteration": "SaYA tuMbuH leWAt raSa tiDak nyaMAn, peLan-peLan.",
+      "category": "Growth",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Small wins are stacking up for me.",
+      "indonesian": "Kemenangan kecilku terus bertumpuk, pelan tapi pasti.",
+      "transliteration": "KeMeNAngAn keCiLku teRus berTUmPuk, peLan taPi paSTi.",
+      "category": "Growth",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "Today I practice, not perfection.",
+      "indonesian": "Hari ini saya latihan, bukan mencari kesempurnaan.",
+      "transliteration": "HAri iNi saYA laTiHan, buKan meNcaRi keSemPurNaan.",
+      "category": "Growth",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I notice progress in how I talk.",
+      "indonesian": "Saya melihat progres dari cara saya berbicara.",
+      "transliteration": "SaYA meLiHat proGres daRi caRa saYA berBIcara.",
+      "category": "Growth",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "My confidence grows with each attempt.",
+      "indonesian": "KePercayaan diri saya tumbuh setiap kali saya mencoba.",
+      "transliteration": "KePerCAYaaN diRi saYA tumBUH seTiap kaLi saYA coBA.",
+      "category": "Growth",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’m learning to ask for help.",
+      "indonesian": "Saya sedang belajar untuk meminta bantuan.",
+      "transliteration": "SaYA seDang beLaJar unTuk meMinta baNTuAn.",
+      "category": "Growth",
+      "generated_at": "2026-12-04T18:25:45.187208"
+    },
+    {
+      "english": "I’m upgrading my routines, slowly.",
+      "indonesian": "Saya membenahi rutinitas saya, sedikit demi sedikit.",
+      "transliteration": "SaYA memBeNAhi ruTiNiTas saYA, seDiKit deMi seDiKit.",
+      "category": "Growth",
+      "generated_at": "2026-12-04T18:25:45.187208"
     }
   ],
-  "last_updated": "2026-12-03T12:04:58.644892"
+  "last_updated": "2026-12-04T18:25:45.187208"
 }
