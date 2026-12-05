@@ -803,7 +803,39 @@
     {
       "category": "Growth",
       "date": "2026-12-04"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-05"
     }
   ],
-  "last_updated": "2026-12-04T18:25:45.204255"
+  "last_updated": "2026-12-05T18:27:06.805541"
 }
