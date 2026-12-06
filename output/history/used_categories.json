@@ -835,7 +835,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-12-05"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-06"
     }
   ],
-  "last_updated": "2026-12-05T18:27:06.805541"
+  "last_updated": "2026-12-06T18:17:01.116698"
 }
