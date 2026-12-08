@@ -899,7 +899,39 @@
     {
       "category": "Phone Calls & Messages",
       "date": "2026-12-07"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-08"
     }
   ],
-  "last_updated": "2026-12-07T23:19:13.104285"
+  "last_updated": "2026-12-08T21:37:03.133367"
 }
