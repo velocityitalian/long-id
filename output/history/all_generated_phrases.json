@@ -28975,7 +28975,399 @@
       "transliteration": "Aku merasa AMAN ketika kamu DEKAT",
       "category": "Feelings & Emotions",
       "generated_at": "2026-12-11T02:57:38.781135"
+    },
+    {
+      "english": "Hi, welcome—I'm glad you came.",
+      "indonesian": "Hai, selamat datang, aku senang kamu datang.",
+      "transliteration": "Hai, selamat DATANG, aku seNANG kamu DAtaNG.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Good afternoon, nice to meet you.",
+      "indonesian": "Selamat siang, senang bertemu dengan Anda.",
+      "transliteration": "SeLAtat SIANG, seNANG BERtemu deNGAN Anda.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Hello, thanks for taking time today.",
+      "indonesian": "Halo, terima kasih sudah meluangkan waktu hari ini.",
+      "transliteration": "HaLO, teRIMA kaSIH suDah meLUANGkan WAktu haRI iNi.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Are we meeting for the project?",
+      "indonesian": "Kita bertemu untuk proyeknya, ya?",
+      "transliteration": "KIta BERtemu unTUK proYeknya, YA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I heard you run this team.",
+      "indonesian": "Aku dengar kamu memimpin tim ini.",
+      "transliteration": "Aku DENGar kaMU meMIMpin tim iNi.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "May I say hello properly to you?",
+      "indonesian": "Boleh aku menyapa kamu dengan benar?",
+      "transliteration": "BOleh aku meNYAPA kamu deNGAN beNAR?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Hi, I'm here—what's your name?",
+      "indonesian": "Halo, aku sudah datang, namamu siapa?",
+      "transliteration": "HaLO, aku suDAH daTANG, namaMU SIAPA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I track my progress honestly.",
+      "indonesian": "Aku mencatat progresku dengan jujur.",
+      "transliteration": "Aku ME-NCA-TAT pro-GRES-ku de-ngan JUJUR.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Today I practice one brave step.",
+      "indonesian": "Hari ini aku berlatih satu langkah berani.",
+      "transliteration": "Ha-ri i-ni Aku ber-LA-TIH sa-tu LAngkah be-RA-ni.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "My growth needs rest too.",
+      "indonesian": "Pertumbuhanku butuh istirahat juga.",
+      "transliteration": "Per-TUM-buh-an-ku BU-tuh is-TI-RA-hat JU-ga.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I let results take time.",
+      "indonesian": "Aku membiarkan hasil datang perlahan.",
+      "transliteration": "Aku mem-BIAR-kan HA-sil da-tang per-LA-han.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I choose progress over perfect timing.",
+      "indonesian": "Aku memilih maju, bukan menunggu waktu yang sempurna.",
+      "transliteration": "Aku ME-mi-lih ma-JU, bu-kan me-NUNG-gu WAK-tu yang SEMPUR-na.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I learn from feedback without defending.",
+      "indonesian": "Aku belajar dari masukan tanpa membela diri.",
+      "transliteration": "Aku BE-LA-jar de-ri ma-su-KAN tan-pa mem-BE-la di-ri.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I water small goals, daily.",
+      "indonesian": "Aku menyiram tujuan kecil setiap hari.",
+      "transliteration": "Aku me-NYI-RAM TUA-juan ke-CIL se-tiap HA-ri.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I’m choosing hope, one breath at a time",
+      "indonesian": "Aku memilih harapan, satu napas demi satu napas",
+      "transliteration": "Aku mEmILih HArApan, sATu nApas dEmi sATu nApas",
+      "category": "Hope",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Hope helps me stop spiraling",
+      "indonesian": "Harapan membantuku berhenti berputar di pikiran",
+      "transliteration": "HArApan mEmbantUKu berhEnti bErputar dI pIkiran",
+      "category": "Hope",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I can hope and still feel scared",
+      "indonesian": "Aku bisa berharap, meski aku takut",
+      "transliteration": "Aku bIsa bErHArAp, mEski aku TAKut",
+      "category": "Hope",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Let’s talk, then hope can grow",
+      "indonesian": "Mari bicara, lalu harapan bisa tumbuh",
+      "transliteration": "MaRi biCara, lalu HArApan bIsa tUmBuh",
+      "category": "Hope",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Hope sounds like I’ll manage somehow",
+      "indonesian": "Harapan terdengar seperti aku pasti bisa mengatasi",
+      "transliteration": "HArApan tErdeNgar sEperti aku pAsTi bIsa mEngATasi",
+      "category": "Hope",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I keep hope alive through small acts",
+      "indonesian": "Aku menjaga harapan tetap hidup lewat hal-hal kecil",
+      "transliteration": "Aku mEnjaga HArApan tEtAp hIdUp lEwat hAl-hAl kEcIl",
+      "category": "Hope",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I ask, then I hope again",
+      "indonesian": "Aku bertanya, lalu aku berharap lagi",
+      "transliteration": "Aku bErtaNya, lalu aku bErHArAp lAgi",
+      "category": "Hope",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "You make people feel welcome",
+      "indonesian": "Kamu membuat orang merasa disambut dengan hangat",
+      "transliteration": "KaMu membuAT orang merasa disambut deNGAN hangat",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Thanks for your gentle guidance today",
+      "indonesian": "Terima kasih atas bimbinganmu yang lembut hari ini",
+      "transliteration": "TeRiMa kaSih aTas bimBingAnmu yang lemBUT haRi iNi",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I needed that reassurance from you",
+      "indonesian": "Aku butuh kepastian dan ketenangan darimu",
+      "transliteration": "Aku buTuh kepASan dan keteNaNGan daRiMu",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "You speak kindly, even when busy",
+      "indonesian": "Kamu tetap bicara dengan baik meski sedang sibuk",
+      "transliteration": "KaMu teTap biCara deNGAN baiK meSKI seDang SIbuk",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Let me help, just a little",
+      "indonesian": "Biar aku bantu, sedikit saja dulu",
+      "transliteration": "BIar aku BANtu, SI dik saJa duLU",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Your words are calming and clear",
+      "indonesian": "Kata-katamu menenangkan dan jelas",
+      "transliteration": "KaTa-kaTAmu meNENangKAN dan JElas",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "You noticed what I was struggling with",
+      "indonesian": "Kamu melihat jelas aku sedang kesulitan",
+      "transliteration": "KaMu meLIhat jeLAS aku seDang keSuLiTan",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Hi, are you taking new patients?",
+      "indonesian": "Halo, apakah Anda menerima pasien baru?",
+      "transliteration": "HALO, apakah Anda MENERIMA pasien BARU?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I need my prescription renewed today.",
+      "indonesian": "Saya perlu resep saya diperpanjang hari ini.",
+      "transliteration": "Saya PERLU resep saya diperPANJANG hari INI.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Where can I fill this medicine?",
+      "indonesian": "Di mana saya bisa menebus obat ini?",
+      "transliteration": "Di MAna saya BISA MENEBUS obat INI?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Can you help me choose the right one?",
+      "indonesian": "Bisa bantu saya memilih yang paling cocok?",
+      "transliteration": "BISA bantu saya MEMILIH yang paling COcok?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I brought my old receipt for reference.",
+      "indonesian": "Saya membawa struk lama sebagai referensi.",
+      "transliteration": "Saya MEMBAWA struk laMA seBAGAI REFERENSI.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Do I need a referral to see a doctor?",
+      "indonesian": "Apakah saya perlu rujukan untuk menemui dokter?",
+      "transliteration": "Apakah saya PERLU RUJUKAN unTUK menemui DOKTER?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "What’s the proper dose for me?",
+      "indonesian": "Berapa dosis yang tepat untuk saya?",
+      "transliteration": "BERApa DOSIS yang TEpat unTUK saya?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Today, speak to yourself with respect.",
+      "indonesian": "Hari ini, bicara pada dirimu dengan hormat.",
+      "transliteration": "HAri ini BICAra pada DIRimu dengan HORMat.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Let gratitude soften the hardest moments.",
+      "indonesian": "Bersyukur bisa melunakkan momen tersulit.",
+      "transliteration": "berSYUkur bisa melunakkan MOmen terSULIT.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "One tiny action can shift everything.",
+      "indonesian": "Satu tindakan kecil bisa menggeser semuanya.",
+      "transliteration": "SAtru TINdak-an KEcil bisa mengGESER semuanya.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Move your body, then notice the change.",
+      "indonesian": "Gerakkan tubuhmu, lalu rasakan perubahannya.",
+      "transliteration": "geRAKkan tuBuhmu, lalu raSAnkan peRUbahannya.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Make room for rest, no guilt.",
+      "indonesian": "Istirahatlah, tanpa rasa bersalah.",
+      "transliteration": "isTIrahATlah, TANpa rasa berSAlaH.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Choose honesty, even when it’s tough.",
+      "indonesian": "Pilih kejujuran, meski terasa sulit.",
+      "transliteration": "piLih keJUjur-an, meSKI teRasa SUlit.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Your story is still being written.",
+      "indonesian": "Cerita kamu masih terus ditulis.",
+      "transliteration": "CEri-ta kamu MASih teRUS diTULis.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I want to be your comfort.",
+      "indonesian": "Aku ingin jadi tempatmu nyaman.",
+      "transliteration": "Aku INGIN jadi temPAThmu NYAman.",
+      "category": "Love",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Come here, let me kiss you.",
+      "indonesian": "Sini dulu, aku mau cium kamu.",
+      "transliteration": "SI-ni DU-lu, aku MAU CI-um ka-mu.",
+      "category": "Love",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Your love makes me brave.",
+      "indonesian": "Cintamu bikin aku berani.",
+      "transliteration": "CInta-mu BI-kin aku BE-ra-ni.",
+      "category": "Love",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I’m proud of us together.",
+      "indonesian": "Aku bangga pada kita berdua.",
+      "transliteration": "Aku BAN-ga pa-da ki-ta ber-du-a.",
+      "category": "Love",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "When you text, I smile.",
+      "indonesian": "Kalau kamu chat, aku langsung senyum.",
+      "transliteration": "KA-lau ka-mu chat, aku LANgsung SENYUM.",
+      "category": "Love",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I choose you, even on hard days.",
+      "indonesian": "Aku pilih kamu, meski hari sulit.",
+      "transliteration": "Aku PI-lih ka-mu, me-ski HA-ri SU-lit.",
+      "category": "Love",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Let’s talk, really talk tonight.",
+      "indonesian": "Yuk ngobrol, beneran ngobrol malam ini.",
+      "transliteration": "Yuk NGObrol, beNEnan NGoBrol ma-lam i-ni.",
+      "category": "Love",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Who’s ready for the first toast?",
+      "indonesian": "Siapa yang siap untuk toast pertama?",
+      "transliteration": "Siapa yang siap untuk TOAST pertaMA?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Turn up the music, please!",
+      "indonesian": "Kita naikkan musiknya ya, tolong!",
+      "transliteration": "KiTA naikkan muSIKnya ya, TOlong!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Let’s do a quick birthday countdown!",
+      "indonesian": "Kita hitung mundur sebentar untuk ulang tahun, ya!",
+      "transliteration": "KiTA HItung munDur sebentar unTuk uLang taHun, ya!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Pass the snacks, I’m starving!",
+      "indonesian": "Tolong, bagi snack-nya, aku lapar banget!",
+      "transliteration": "Tolong, baGI SNACK-nya, aKU laPar baBang!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Can you bring the sauce for dipping?",
+      "indonesian": "Bisa bawa saus buat cocolan?",
+      "transliteration": "BiSa baWa SAUS buAT coCOLan?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "Next game starts in five minutes!",
+      "indonesian": "Permainan berikutnya mulai lima menit lagi!",
+      "transliteration": "PermaiNAN beRIkutnya MUlai LIma meNit laGi!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T02:55:36.749067"
+    },
+    {
+      "english": "I love this theme, it feels fun!",
+      "indonesian": "Aku suka tema ini, terasa seru!",
+      "transliteration": "aKU suKa TEma iNi, terasa seRU!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T02:55:36.749067"
     }
   ],
-  "last_updated": "2026-12-11T02:57:38.781135"
+  "last_updated": "2026-12-12T02:55:36.749067"
 }
