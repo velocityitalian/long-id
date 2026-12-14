@@ -1059,7 +1059,39 @@
     {
       "category": "Cultural Traditions",
       "date": "2026-12-13"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-14"
     }
   ],
-  "last_updated": "2026-12-13T01:36:47.578868"
+  "last_updated": "2026-12-14T01:23:47.809578"
 }

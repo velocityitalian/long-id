@@ -29759,7 +29759,399 @@
       "transliteration": "maTIkan aUto senYA pkaN SUaRA pONsel saAT upaCAra",
       "category": "Cultural Traditions",
       "generated_at": "2026-12-13T01:36:47.558803"
+    },
+    {
+      "english": "Come home soon, okay?",
+      "indonesian": "Pulang cepat ya, boleh?",
+      "transliteration": "PUlang cepat YA, boleh?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I fixed the door latch.",
+      "indonesian": "Aku sudah memperbaiki pengait pintu.",
+      "transliteration": "AKU SUdah memperBAIKI pengAIT pinTU.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Let me fold these clothes.",
+      "indonesian": "Aku mau melipat baju ini dulu.",
+      "transliteration": "AKU mau MEliPAt BAju iNI DULU.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Breakfast smells great, thank you.",
+      "indonesian": "Sarapanmu wangi sekali, makasih ya.",
+      "transliteration": "SArapanMU wanGI seKALI, maKASih YA.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Who’s picking up the kids today?",
+      "indonesian": "Siapa yang menjemput anak-anak hari ini?",
+      "transliteration": "SIaPA yang menJEMput aNAK-aNAK haRI iNI?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "We can make the living room cozy.",
+      "indonesian": "Kita bikin ruang keluarga makin nyaman, ya.",
+      "transliteration": "KIta biKIN RUang keLUarGA maKIN nyaMAN, ya.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Can you check the smoke alarm?",
+      "indonesian": "Bisa cek alarm asapnya, ya?",
+      "transliteration": "biSA cek alARM aSAPnya, ya?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Where is the next intersection?",
+      "indonesian": "Di mana persimpangan berikutnya?",
+      "transliteration": "Di mana PER sim pan gan BER ikut nya?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "How do I get there from here?",
+      "indonesian": "Bagaimana cara ke sana dari sini?",
+      "transliteration": "Ba gaima na ca ra ke sa na da ri si ni?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Which way leads to the main road?",
+      "indonesian": "Jalan mana yang menuju ke jalan utama?",
+      "transliteration": "Ja lan ma na yang me NUJU ke ja lan U ta ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Is there a traffic light ahead?",
+      "indonesian": "Apakah ada lampu lalu lintas di depan?",
+      "transliteration": "A pa kah A da lam pu LU la LU lin tas di de pan?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Can you point out the bus route?",
+      "indonesian": "Bisa tunjukkan rute busnya?",
+      "transliteration": "BI sa tu njuk kan RU te BUS nya?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "What street is closest to me?",
+      "indonesian": "Jalan apa yang paling dekat dengan saya?",
+      "transliteration": "Ja lan a pa yang pa ling de kat de ngan SA ya?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Do I take the road on the left?",
+      "indonesian": "Apakah saya harus lewat di kiri?",
+      "transliteration": "A pa kah sa ya HAR us le wat di KI ri?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "You remind me to breathe.",
+      "indonesian": "Kamu mengingatkanku untuk bernapas.",
+      "transliteration": "kamu mengINGatkan-kU untuk berNAfas.",
+      "category": "Friendship",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "When I fall, you listen first.",
+      "indonesian": "Saat aku jatuh, kamu dengar dulu.",
+      "transliteration": "saat a-ku JATUH, kamu denGAR duLU.",
+      "category": "Friendship",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "You don’t ghost me, ever.",
+      "indonesian": "Kamu tidak menghilang begitu saja.",
+      "transliteration": "kamu tiDAK mengHILANG beGITU saJA.",
+      "category": "Friendship",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "We hype each other, honestly.",
+      "indonesian": "Kita saling menyemangati dengan jujur.",
+      "transliteration": "kiTa saLING meNYEmanGATI deNGAN JUjur.",
+      "category": "Friendship",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "You bring snacks and calm.",
+      "indonesian": "Kamu bawa camilan dan ketenangan.",
+      "transliteration": "kamu BAwa CAmiLAN dan keTENANGan.",
+      "category": "Friendship",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I feel understood, not fixed.",
+      "indonesian": "Aku merasa dimengerti, bukan diperbaiki.",
+      "transliteration": "a-ku meRASA diMENGerti, buKAN diPERbaiki.",
+      "category": "Friendship",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "You tell me the truth, softly.",
+      "indonesian": "Kamu bilang yang sebenarnya, dengan lembut.",
+      "transliteration": "kamu BIlang yang seBENarnya, deNGAN lembut.",
+      "category": "Friendship",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Hi, I have a quick question.",
+      "indonesian": "Halo, saya mau tanya sedikit.",
+      "transliteration": "HA-lo, sa-ya MA-uu TAN-ya SI-dik",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Are you available for a call?",
+      "indonesian": "Apakah Anda bisa dihubungi sekarang?",
+      "transliteration": "a-pa-kah a-nda BI-sa di-HU-bun-gi se-ka-rang",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I’m sending the invoice now.",
+      "indonesian": "Saya kirimkan fakturnya sekarang.",
+      "transliteration": "sa-ya KI-rim-kan FAK-tuRnya se-ka-rang",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Can I speak to the supervisor?",
+      "indonesian": "Bisa saya bicara dengan atasan?",
+      "transliteration": "BI-sa sa-ya bi-ca-ra de-ngan a-ta-san",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Please don’t call the neighbor.",
+      "indonesian": "Tolong jangan hubungi tetangga.",
+      "transliteration": "TOL-ong ja-ngan HU-bu ngi te-tang-ga",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I changed my schedule, sorry.",
+      "indonesian": "Saya ubah jadwalnya, maaf ya.",
+      "transliteration": "sa-ya U-bah ja-dwal-nya maaf YA",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Could you confirm the driver’s name?",
+      "indonesian": "Bisa konfirmasi nama drivernya?",
+      "transliteration": "BI-sa kon-fir-ma-si NA-ma dri-ver-nya",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Can I get a fresh batch today?",
+      "indonesian": "Bisa saya ambil yang baru keluar hari ini?",
+      "transliteration": "Bisa saya ambil yang BARU keluar hari ini?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "What’s the most popular cake slice?",
+      "indonesian": "Kue apa yang paling laris hari ini?",
+      "transliteration": "Kue apa yang paling LARIS hari ini?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Do you have almond croissants left?",
+      "indonesian": "Masih ada croissant almond, ya?",
+      "transliteration": "Masih ada croissant ALMOND, ya?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I’ll take a warm roll, please.",
+      "indonesian": "Saya mau roti gulung yang hangat, ya.",
+      "transliteration": "Saya MAU roti GULUNG yang HANGAT, ya.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Can I try a tasting flight?",
+      "indonesian": "Bisa coba beberapa varian sekaligus?",
+      "transliteration": "Bisa coba beberapa VARIAN sekaligus?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Do you bake sourdough cookies too?",
+      "indonesian": "Apa kalian juga membuat kue sourdough?",
+      "transliteration": "Apa kalian juga membuat KUE sourdough?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Is your butter better than usual?",
+      "indonesian": "Menteganya enak banget, ya?",
+      "transliteration": "MENTEGAnya enak banget, ya?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I trust the timing. Breathe.",
+      "indonesian": "Aku percaya timingnya, tarik napas dulu.",
+      "transliteration": "Aku PERCAYA timingnya, TAKAR napas dulu.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Let’s wait for the right moment.",
+      "indonesian": "Kita tunggu momen yang tepat dulu.",
+      "transliteration": "KiTA TUNGgu moMEN yang tePAT dulu.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Take your time, I won’t disappear.",
+      "indonesian": "Tenang saja, aku tidak akan pergi.",
+      "transliteration": "TE-nang SAja, aku tiDak aKAN perGI.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Give it a chance to land.",
+      "indonesian": "Beri kesempatan supaya ini terasa pas.",
+      "transliteration": "BEri KE-sempatan suPAya iNI teRASA pas.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "We’ll take this step when ready.",
+      "indonesian": "Kita ambil langkah ini kalau sudah siap.",
+      "transliteration": "KiTA amBI lAEM pang iNi kaLau suDah saPIP.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "No need to react instantly, please.",
+      "indonesian": "Jangan buru-buru bereaksi, ya.",
+      "transliteration": "JANgan BUru-BUru beREak-si, ya.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Wait, listen first, then decide.",
+      "indonesian": "Dengar dulu, baru putuskan.",
+      "transliteration": "DENGar DUlu, BAru puTUSkan.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I agree with your main idea.",
+      "indonesian": "Saya setuju dengan gagasan utamamu.",
+      "transliteration": "Saya SETUJU dengan GAGASAN uta-mu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Yes, I think that's the right call.",
+      "indonesian": "Ya, saya rasa itu pilihan yang tepat.",
+      "transliteration": "Ya, saya RASA itu PILIHAN yang TEPAT.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I’m comfortable with that decision.",
+      "indonesian": "Saya merasa nyaman dengan keputusan itu.",
+      "transliteration": "Saya MERASA NYAMAN dengan KEPUTUSAN itu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I agree, but let's tighten the details.",
+      "indonesian": "Saya setuju, tapi mari kita rapikan detailnya.",
+      "transliteration": "Saya se-TUJU, tapi ma-RI ki-ta raPIkan de-TALnya.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I’m with you, and here’s why.",
+      "indonesian": "Saya sependapat denganmu, dan ini alasannya.",
+      "transliteration": "Saya se-PENdapat dengan-MU, dan ini a-LAS-an-nya.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Okay, I’m convinced by the logic.",
+      "indonesian": "Baik, saya yakin dengan logikanya.",
+      "transliteration": "Baik, saya YAKIN de-ngan LO-gi-ka-nya.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Totally, that matches my experience.",
+      "indonesian": "Benar sekali, itu sesuai pengalaman saya.",
+      "transliteration": "Be-nar SE-ka-li, i-tu se-SUAI pen-GA-la-man SA-ya.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Where is the gate for flight number",
+      "indonesian": "Di mana gate untuk nomor penerbangan ini, ya?",
+      "transliteration": "Di mA na gATE un tuk no mor pe nER ban gan i ni, ya?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "What time does this airline board",
+      "indonesian": "Pesawat ini mulai boarding jam berapa?",
+      "transliteration": "pe sa wat i ni mu lai bOR ding jam be ra pa?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Is there a free charging station",
+      "indonesian": "Ada colokan gratis untuk cas HP, tidak?",
+      "transliteration": "A da co lo kan GRA tis un tuk cas hP, ti dak?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "I dropped my boarding pass, help",
+      "indonesian": "Saya kehilangan boarding pass, bisa dibantu?",
+      "transliteration": "sa YA ke H lang an bOR ding pas, bi sa di ban tu?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Can I bring liquids through security",
+      "indonesian": "Saya boleh bawa cairan lewat keamanan, ya?",
+      "transliteration": "sa YA bo leh ba wa cai ran le wAt ke a ma nan, ya?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Which side is immigration for arrivals",
+      "indonesian": "Kalau untuk kedatangan, imigrasi di sebelah mana?",
+      "transliteration": "ka lau un tuk ke da tang an, i mi gra si di se be laH ma na?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T01:23:47.789752"
+    },
+    {
+      "english": "Where do I get a baggage tag",
+      "indonesian": "Di mana saya bisa ambil label bagasi?",
+      "transliteration": "Di ma na sa ya bi sa aMBIL la bel ba ga si?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T01:23:47.789752"
     }
   ],
-  "last_updated": "2026-12-13T01:36:47.558803"
+  "last_updated": "2026-12-14T01:23:47.789752"
 }
