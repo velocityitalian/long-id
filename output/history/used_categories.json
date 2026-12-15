@@ -1091,7 +1091,39 @@
     {
       "category": "Travel & Airport",
       "date": "2026-12-14"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-15"
     }
   ],
-  "last_updated": "2026-12-14T01:23:47.809578"
+  "last_updated": "2026-12-15T07:06:05.353781"
 }
