@@ -1123,7 +1123,39 @@
     {
       "category": "Balance",
       "date": "2026-12-15"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-16"
     }
   ],
-  "last_updated": "2026-12-15T07:06:05.353781"
+  "last_updated": "2026-12-16T04:34:16.695946"
 }
