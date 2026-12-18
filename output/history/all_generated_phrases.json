@@ -31719,7 +31719,399 @@
       "transliteration": "U-bah ke-raGU-an ja-di perTAN-ya-an",
       "category": "Inspiration",
       "generated_at": "2026-12-17T16:05:59.929906"
+    },
+    {
+      "english": "Selamat, everyone, happy birthday!",
+      "indonesian": "Selamat ulang tahun untuk semuanya!",
+      "transliteration": "Selamat ulang TAHUN unTUK SEmuanya!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Where should we sit for dinner?",
+      "indonesian": "Kalian mau duduk di mana untuk makan malam?",
+      "transliteration": "KAlian mau DUduk di MAna unTUK maKan maLam?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I brought homemade cake, please try!",
+      "indonesian": "Aku bawa kue buatan sendiri, coba ya!",
+      "transliteration": "Aku BAwa kue buA TAN SENdi ri, coBA ya!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Who wants to help serve food?",
+      "indonesian": "Siapa yang bisa bantu menyajikan makanan?",
+      "transliteration": "SiAPA yang BIsa BANtu meNYa jiKAN maKANan?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "This toast is for you, seriously.",
+      "indonesian": "Satu gelas untukmu dulu, serius ya!",
+      "transliteration": "sa TU geLas unTUKmu DUlu, SErius ya!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Let’s sing the chorus together now.",
+      "indonesian": "Ayo kita nyanyi bagian chorus bareng sekarang.",
+      "transliteration": "Ayo kiTA Nyan yi baGian CHOrus baREng seKARang.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Save me a dance spot, please.",
+      "indonesian": "Simpan satu tempat buat aku buat nari ya.",
+      "transliteration": "SIMpan sa TU temPAT buAT aKU buAT naRI ya.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Hello, I need urgent medicine help",
+      "indonesian": "Halo, saya perlu bantuan obat yang segera",
+      "transliteration": "Halo, saya PERLU bantuan obat yang SEGERA",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Can you check my allergy history?",
+      "indonesian": "Bisa cek riwayat alergi saya dulu?",
+      "transliteration": "BISA cek RIWAYAT alergi saya DULU",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "What’s the cheapest equivalent here?",
+      "indonesian": "Yang paling murah, ada obat pengganti?",
+      "transliteration": "Yang PAING murah, ada OBAT pengGANTI",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Is this medicine okay for pregnancy?",
+      "indonesian": "Apakah obat ini aman untuk ibu hamil?",
+      "transliteration": "APA kah OBAT ini AMAN untuk IBU HAMIL",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I have diabetes, what should I know?",
+      "indonesian": "Saya punya diabetes, apa yang harus saya perhatikan?",
+      "transliteration": "Saya PUNYA DIABETES, APA yang harus saya PERHATIKAN",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Can I get a flu shot today?",
+      "indonesian": "Bisa vaksin flu hari ini?",
+      "transliteration": "BISA VAKSIN flu HARI ini",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Is there any caffeine in this?",
+      "indonesian": "Apakah obat ini mengandung kafein?",
+      "transliteration": "APAKAH obat ini MENGANDUNG kaFEIN",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Can we be alone for a bit?",
+      "indonesian": "Bisa kita cari waktu berduaan sebentar?",
+      "transliteration": "Bisa kita cari waktu berDUA-an sebentar?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I want your honest opinion tonight.",
+      "indonesian": "Aku pengin dengar pendapat jujur kamu malam ini.",
+      "transliteration": "Aku pengin dengar penDAPAT JUJUR kamu maLAM iNi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Stay with me, no rushing.",
+      "indonesian": "Tinggal sebentar sama aku, jangan buru-buru.",
+      "transliteration": "Tinggal sebentar saMA aku, janGAN buRU-buRU.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Your touch always makes me melt.",
+      "indonesian": "Sentuhan kamu selalu bikin aku luluh.",
+      "transliteration": "SENtuHAN kamu seLALU biKiN aku LU-luh.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Let’s share something sweet, right now.",
+      "indonesian": "Yuk, kita bagi sesuatu yang manis, sekarang juga.",
+      "transliteration": "Yuk, kita bagi seSUATU yang MANIS, seKARang juga.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I love how you listen closely.",
+      "indonesian": "Aku suka cara kamu mendengarkan dengan serius.",
+      "transliteration": "Aku suKA caRA kamu MENdengarkan deNGAN SErius.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I want a slow dance with you.",
+      "indonesian": "Aku pengin joget pelan bareng kamu.",
+      "transliteration": "Aku pengin JOGet pelan baRANG kamu.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "What sauces are available today?",
+      "indonesian": "Saos apa saja yang tersedia hari ini?",
+      "transliteration": "SaOS apa saJa yang teRseDIa haRI iNi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Is there a rice-free option?",
+      "indonesian": "Ada pilihan tanpa nasi?",
+      "transliteration": "A da piLihAN taNpa naSI?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Can I swap fries for rice?",
+      "indonesian": "Bisa ganti kentang goreng jadi nasi?",
+      "transliteration": "BiSA ganTI kenTANG goReng jaDi naSI?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Do you have spicy tuna today?",
+      "indonesian": "Apakah ada tuna pedas hari ini?",
+      "transliteration": "ApaKah aDA tuNA peDAS haRI iNI?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I want it extra crispy, please.",
+      "indonesian": "Saya ingin lebih renyah, ya.",
+      "transliteration": "SaYA inGin leBIH reNYAH, ya.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Can I get a smaller bowl?",
+      "indonesian": "Bisa dibikinkan porsi yang lebih kecil?",
+      "transliteration": "BiSA diBIKinkan pORsi yang leBIH keCIL?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Is there a soup starter here?",
+      "indonesian": "Apakah ada sup sebagai pembuka?",
+      "transliteration": "ApaKah aDA sup seBAgai pemBUka?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I might be having a stroke",
+      "indonesian": "Saya mungkin sedang mengalami stroke.",
+      "transliteration": "SAya mungKIN seDang meNGalaMI sTROKE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "My speech is suddenly slurred",
+      "indonesian": "Bicara saya mendadak jadi pelo.",
+      "transliteration": "BiCara saYA menDaDAk JAdi peLO.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "One side of my body feels weak",
+      "indonesian": "Tubuh saya sebelah terasa lemah.",
+      "transliteration": "TUbuh saYA seBeLAH teRasa leMAH.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Can you call an ambulance now",
+      "indonesian": "Tolong telepon ambulans sekarang.",
+      "transliteration": "ToLONG teLEpon aMbuLANS seKARang.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I think I lost consciousness again",
+      "indonesian": "Sepertinya saya pingsan lagi.",
+      "transliteration": "SEperTINya saYA pinsan LAgi.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I feel dizzy when I stand up",
+      "indonesian": "Saya pusing kalau berdiri.",
+      "transliteration": "SAya puSIng kaLau berDIri.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Do I look pale to you",
+      "indonesian": "Apakah saya terlihat pucat?",
+      "transliteration": "aPAkah saYA teRLihat puCAT?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I trust my own pace today.",
+      "indonesian": "Aku percaya pada ritmeku hari ini.",
+      "transliteration": "Aku PER-CAY-a pada RIT-mek-u HA-ri i-ni.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I speak with honesty, not fear.",
+      "indonesian": "Aku bicara dengan jujur, bukan karena takut.",
+      "transliteration": "Aku BI-ca-ra de-ngan JU-jur, bu-kan ka-re-na TA-kut.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "It’s okay if I don’t know yet.",
+      "indonesian": "Tidak apa-apa kalau aku belum tahu.",
+      "transliteration": "Ti-dak a-pa-a-pa ka-lau aku BU-lum ta-hu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I’m learning out loud, and that’s fine.",
+      "indonesian": "Aku belajar dengan suara keras, dan itu baik.",
+      "transliteration": "Aku BE-la-jar de-ngan SU-a-ra ke-ras, dan i-tu BAIK.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I’ll ask follow-ups when I need clarity.",
+      "indonesian": "Aku akan bertanya lagi kalau butuh kejelasan.",
+      "transliteration": "Aku a-kan ber-TAN-ya la-gi ka-lau bu-tuh ke-JE-la-san.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I make room for my own confidence.",
+      "indonesian": "Aku memberi ruang untuk rasa percaya diriku.",
+      "transliteration": "Aku mem-be-ri RU-ang un-tuk ra-sa per-CAY-a di-ri-ku.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "I don’t apologize for taking space.",
+      "indonesian": "Aku tidak meminta maaf karena mengambil ruang.",
+      "transliteration": "Aku ti-dak mem-in-ta ma-af ka-re-na meng-am-bil RU-ang.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Start before you feel ready.",
+      "indonesian": "Mulai sebelum kamu merasa siap.",
+      "transliteration": "MULAI sebelum kamu merasa SIAP.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Today, ship something you can use.",
+      "indonesian": "Hari ini, kirimkan sesuatu yang bisa dipakai.",
+      "transliteration": "HARI ini, KIRIMkan sesuatu yang bisa dipakai.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Make it easier, not perfect.",
+      "indonesian": "Buat lebih mudah, bukan sempurna.",
+      "transliteration": "BUAT lebih MUDAH, bukan SEMPURNA.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Say what you do, then do it.",
+      "indonesian": "Katakan apa yang kamu lakukan, lalu lakukan.",
+      "transliteration": "KATAkan apa yang kamu LAKUKAN, lalu LAKUKAN.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Turn plans into messages and meetings.",
+      "indonesian": "Ubah rencana jadi pesan dan pertemuan.",
+      "transliteration": "Ubah RENCANA jadi PESAN dan PERtemuan.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Protect your focus like it pays rent.",
+      "indonesian": "Jaga fokusmu seperti bayarannya tiap hari.",
+      "transliteration": "JAGA foKUSmu seperti bayarannya tiap HARI.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "One call now can change everything.",
+      "indonesian": "Satu panggilan sekarang bisa mengubah semuanya.",
+      "transliteration": "SATU PANggilan seKARANG bisa mengubah SEMUAnya.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Wear something modest for ceremonies",
+      "indonesian": "Pakai pakaian yang sopan saat upacara",
+      "transliteration": "PAKAI pakaian yang SOPAN saat UPAcara",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Bring fruit to share, not just for you",
+      "indonesian": "Bawa buah untuk dibagi, bukan cuma buat sendiri",
+      "transliteration": "BAWA buah untuk DIBAGI, buKAN cuma buat SENdiri",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Join the penjor decorating day",
+      "indonesian": "Ikut tradisi menghias penjor",
+      "transliteration": "IKUT TRADISI mengHIAS penJOR",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Learn the local handshake style",
+      "indonesian": "Pelajari cara berjabat tangan setempat",
+      "transliteration": "PELAJARI cara berJAbat TANgan seTEMpAT",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Bow slightly when entering a temple area",
+      "indonesian": "Membungkuk sedikit saat masuk area pura",
+      "transliteration": "MEMbungKUK seDIkit saat MASUK area PUra",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Participate in mutual food sharing",
+      "indonesian": "Ikut bagi makanan hasil kerja bersama",
+      "transliteration": "IKUT bagi MAkanan HA sil kerja berSAma",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T15:59:32.419916"
+    },
+    {
+      "english": "Ask about the meaning of the ceremony",
+      "indonesian": "Tanya dulu makna upacara itu",
+      "transliteration": "TANya DULU MAKna upAcaRA itu",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T15:59:32.419916"
     }
   ],
-  "last_updated": "2026-12-17T16:05:59.929906"
+  "last_updated": "2026-12-18T15:59:32.419916"
 }
