@@ -32895,7 +32895,399 @@
       "transliteration": "BISA kita NGOBROL setelah RAPAT ini?",
       "category": "Work & Office",
       "generated_at": "2026-12-19T15:12:49.858577"
+    },
+    {
+      "english": "I name the fear, then act.",
+      "indonesian": "Aku menamai rasa takut itu, lalu bertindak.",
+      "transliteration": "aku ME-nai RA-sa ta-kut i-tu, lalu BERTINDAK",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I set a 10-minute timer.",
+      "indonesian": "Aku pasang timer sepuluh menit.",
+      "transliteration": "aku pa-sang TI-mer se-pu-luh MENIT",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I do the smallest version first.",
+      "indonesian": "Aku mulai dari versi paling kecil dulu.",
+      "transliteration": "aku MU-lai da-ri ver-si pa-ling KE-cil du-lu",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I clean my thoughts with silence.",
+      "indonesian": "Aku membersihkan pikiranku dengan keheningan.",
+      "transliteration": "aku mem-BER-sih-kan pi-ka-ran-ku de-ngan KE-heNing-an",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I write one sentence I believe.",
+      "indonesian": "Aku menulis satu kalimat yang kupercaya.",
+      "transliteration": "aku me-nU-lis sa-tu ka-lI-mat yang ku-per-CAl-a",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I ask for help before I burn out.",
+      "indonesian": "Aku minta bantuan sebelum aku kelelahan.",
+      "transliteration": "aku min-ta BAN-tuan se-belum aku ke-LE-la-han",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I put my pride down, gently.",
+      "indonesian": "Aku menurunkan harga diriku dengan lembut.",
+      "transliteration": "aku me-nUR-kan har-ga di-ri-ku de-ngan lem-but",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Unclench your hands, shoulders too.",
+      "indonesian": "Kendurkan tanganmu, termasuk bahumu.",
+      "transliteration": "KENDURKAN TANgANmu terMASUK bahuMU.",
+      "category": "Balance",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Balance speed with careful pauses.",
+      "indonesian": "Seimbangkan kecepatan dengan jeda yang hati-hati.",
+      "transliteration": "SEIMBANGkan keCEPATan deNGAN JEDA yang HATI-haTI.",
+      "category": "Balance",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Try a slow sip, then breathe.",
+      "indonesian": "Coba teguk pelan, lalu tarik napas.",
+      "transliteration": "COBA teGUK peLAN, lalu taRIK NApas.",
+      "category": "Balance",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Let your feet feel the floor.",
+      "indonesian": "Rasakan telapak kakimu menyentuh lantai.",
+      "transliteration": "RAsaKAN teLApak KAKImu meNYENtuh LAnti.",
+      "category": "Balance",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Switch to one task, fully.",
+      "indonesian": "Beralih ke satu tugas saja, sepenuhnya.",
+      "transliteration": "BEralih ke SAtu TUGAS saja, sePURUHnya.",
+      "category": "Balance",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Match your focus to your breath.",
+      "indonesian": "Samakan fokusmu dengan napasmu.",
+      "transliteration": "SAMAKkan foKUSmu deNGAN NApasmu.",
+      "category": "Balance",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Walk with purpose, not pressure.",
+      "indonesian": "Berjalanlah dengan tujuan, bukan dengan tekanan.",
+      "transliteration": "BERjaLANlah deNGAN TUAjuan, buKAN deNGAN TEKANan.",
+      "category": "Balance",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I open my window, breathe in.",
+      "indonesian": "Saya membuka jendela, menarik napas.",
+      "transliteration": "Saya membuka JENDELA, menarik NAPAS.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I have breakfast with slow chewing.",
+      "indonesian": "Saya sarapan sambil mengunyah pelan-pelan.",
+      "transliteration": "Saya SARAPAN sambil MENGUNYAH pelan-pelan.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Before coffee, I wash my face.",
+      "indonesian": "Sebelum minum kopi, saya cuci muka dulu.",
+      "transliteration": "Sebelum MINUM KOpi, saya CUCI MUKA dulu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I take vitamins with water.",
+      "indonesian": "Saya minum vitamin dengan air.",
+      "transliteration": "Saya MINUM VITAMIN dengan AIR.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I check my email once, then focus.",
+      "indonesian": "Saya cek email sekali, lalu fokus kerja.",
+      "transliteration": "Saya CEK email SEKALI, lalu FOKUS kerja.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I plan one meeting-free hour.",
+      "indonesian": "Saya sisihkan satu jam tanpa rapat.",
+      "transliteration": "Saya SISIHkan satu JAM tanpa RAPAT.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I stand, roll shoulders, relax.",
+      "indonesian": "Saya berdiri, merotasi bahu, lalu rileks.",
+      "transliteration": "Saya BERdiri, merOtasI BAhu, lalu RIleks.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I forgive you, and I rest.",
+      "indonesian": "Aku memaafkanmu, lalu aku beristirahat.",
+      "transliteration": "Aku memaafkanmu, lalu aku BERISTIRAHAT.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I forgive, no need to punish.",
+      "indonesian": "Aku memaafkan, tak perlu menghukum.",
+      "transliteration": "Aku MEMAAFKAN, tak perlu menghukum.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I forgive, and I stop negotiating.",
+      "indonesian": "Aku memaafkan, dan aku berhenti menawar.",
+      "transliteration": "Aku MEMAAFKAN, dan aku BERHENTI menawar.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I forgive, even if it’s not fair.",
+      "indonesian": "Aku memaafkan, meski ini tidak adil.",
+      "transliteration": "Aku MEMAAFKAN, MESKI ini tidak ADIL.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I forgive, and I keep my dignity.",
+      "indonesian": "Aku memaafkan, dan aku menjaga martabatku.",
+      "transliteration": "Aku MEMAAFKAN, dan aku MENJAGA MARtabatku.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I forgive, and I let the silence heal.",
+      "indonesian": "Aku memaafkan, dan aku biarkan diamnya menyembuhkan.",
+      "transliteration": "Aku MEMAAFKAN, dan aku biARkan DIAmnya meNYEMBUHKAN.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I forgive, but I don’t chase closure.",
+      "indonesian": "Aku memaafkan, tapi aku tidak mengejar kepastian.",
+      "transliteration": "Aku MEMAAFKAN, tapi aku tidak meNGEjar kePAStian.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Come here, I need to talk.",
+      "indonesian": "Sini dulu, gue mau ngomong.",
+      "transliteration": "SINI dulu, gue MAU ngomong",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Wait, I just remembered something.",
+      "indonesian": "Bentar, gue baru inget.",
+      "transliteration": "BENTAR, gue baru INGET",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "That was a wild excuse, honestly.",
+      "indonesian": "Alasan lo kocak banget, serius.",
+      "transliteration": "ALASAN lo KOCAK banget, SERIUS",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "No cap, I’m serious this time.",
+      "indonesian": "Gak ngaco, gue serius kali ini.",
+      "transliteration": "Gak NGAco, gue SERIUS kali ini",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "You’re fast, teach me that.",
+      "indonesian": "Kilat lo, ngajarin gue dong.",
+      "transliteration": "KILAT lo, NGAJARIN gue dong",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Let it go, jangan dipendam.",
+      "indonesian": "Udah lah, jangan dipendam.",
+      "transliteration": "UdaH lah, jangan DIPENDAM",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "That’s not how it works, bro.",
+      "indonesian": "Nggak gitu caranya, bro.",
+      "transliteration": "nggak GITU caranya, bro",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I want to set clear priorities",
+      "indonesian": "Saya ingin menetapkan prioritas yang jelas",
+      "transliteration": "SaYA ingin meneTapkan prioRiTas yang JElas",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Let’s confirm the real goal first",
+      "indonesian": "Mari kita pastikan dulu tujuan yang sebenarnya",
+      "transliteration": "MaRi kiTa pasTiKan duLu tuJuan yang seBenarnya",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I’m doing this for a fresh start",
+      "indonesian": "Saya melakukan ini untuk memulai dari awal yang lebih baik",
+      "transliteration": "SaYA meLaKukan iNi unTuk meMulai daRi aWal yang lebiH baik",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I need a measurable success signal",
+      "indonesian": "Saya perlu indikator keberhasilan yang bisa diukur",
+      "transliteration": "SaYA perLu inDiKaTor keberhaSILan yang biSa diUKur",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "What matters most to you right now?",
+      "indonesian": "Hal apa yang paling penting bagimu saat ini?",
+      "transliteration": "HaL aPa yang paLing penTing baGiMu saat iNi",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "We’re aiming to reduce delays",
+      "indonesian": "Kita ingin mengurangi keterlambatan",
+      "transliteration": "KiTa ingin mengURanGi keTerlaMbaTan",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I want this to move forward smoothly",
+      "indonesian": "Saya ingin ini berjalan dengan lancar",
+      "transliteration": "SaYA ingin iNi berJaLan denGan lanCar",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Let’s decide our priorities today.",
+      "indonesian": "Mari tentukan prioritas kita hari ini.",
+      "transliteration": "Mari tenTUKkan prI-ori-tas ki-ta ha-ri i-ni.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I need a realistic schedule.",
+      "indonesian": "Aku butuh jadwal yang realistis.",
+      "transliteration": "Aku bu-tuh JAD-wal yang re-a-lis-tis.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Can we set a deadline for each task?",
+      "indonesian": "Bisa kita tentukan batas waktu tiap tugas?",
+      "transliteration": "Bi-sa ki-ta TEN-tuk-kan BA-tas wak-tu TIAp tu-gas?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Let’s assign who does what.",
+      "indonesian": "Ayo bagi tugasnya, siapa yang melakukan apa.",
+      "transliteration": "A-yo BA-gi tu-gas-nya, SIa-pa yang me-lak-U-kan a-pa.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "What’s our backup if plans change?",
+      "indonesian": "Apa rencana cadangan kalau semuanya berubah?",
+      "transliteration": "A-pa REN-cA-na CA-dan-gan ka-lau se-mu-a-nya ber-ubah?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "I’ll check documents we still need.",
+      "indonesian": "Aku akan cek dokumen yang masih kita perlukan.",
+      "transliteration": "Aku a-kan cek do-ku-men yang ma-sih ki-ta per-lu-kan.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Let’s plan the order of tasks.",
+      "indonesian": "Kita atur urutan pekerjaan kita.",
+      "transliteration": "Ki-ta a-TUR u-ru-tan pe-ke-ja-an ki-ta.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Choose kindness, even under pressure.",
+      "indonesian": "Pilihlah kebaikan, meski sedang tertekan.",
+      "transliteration": "Pilihlah KEBAIKAN, meSKI seDANG TERtekan.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Make room for other people’s pace.",
+      "indonesian": "Beri ruang untuk tempo orang lain.",
+      "transliteration": "BeRI RUANG unTUK TEMPO oRANG LAIN.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Before judging, try to understand.",
+      "indonesian": "Sebelum menilai, coba pahami dulu.",
+      "transliteration": "SeBELUM MEniLAI, coBA PAHami DUlu.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Ask, then act on what you learn.",
+      "indonesian": "Tanya dulu, lalu ambil langkah dari yang kamu pelajari.",
+      "transliteration": "TANya duLU, LAlu aMBIL langKAH daRI yang kaMU peLAjari.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Protect trust with consistent actions.",
+      "indonesian": "Jaga kepercayaan lewat tindakan yang konsisten.",
+      "transliteration": "JAga keperCAyaAN leWAT TINdakAN yang KONsiSTEN.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Say no when yes would cost too much.",
+      "indonesian": "Ucapkan tidak, jika ya akan terlalu mahal.",
+      "transliteration": "UcapKAN TIidak, jiKA ya aKAN TERlaLU MAhal.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T15:28:44.077379"
+    },
+    {
+      "english": "Let your plan survive the bad day.",
+      "indonesian": "Buat rencana yang tetap jalan saat hari buruk.",
+      "transliteration": "BUat RENcana yang teTAP jaLAN SAAt haRI BURuk.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T15:28:44.077379"
     }
   ],
-  "last_updated": "2026-12-19T15:12:49.858577"
+  "last_updated": "2026-12-20T15:28:44.077379"
 }
