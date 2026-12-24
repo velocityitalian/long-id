@@ -1443,7 +1443,39 @@
     {
       "category": "Confidence",
       "date": "2026-12-23"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2026-12-24"
     }
   ],
-  "last_updated": "2026-12-23T16:54:29.409319"
+  "last_updated": "2026-12-24T16:53:45.662422"
 }

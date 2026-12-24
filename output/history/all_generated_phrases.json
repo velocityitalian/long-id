@@ -34463,7 +34463,399 @@
       "transliteration": "Aku ti-dak per-lu i-zin un-tuk co-ba.",
       "category": "Confidence",
       "generated_at": "2026-12-23T16:54:29.390864"
+    },
+    {
+      "english": "Carry a small offering, softly",
+      "indonesian": "Bawalah sesaji kecil dengan lembut.",
+      "transliteration": "bawaLAH SESAJI KECIL denGAN lemBUT.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Listen for the host’s cue",
+      "indonesian": "Dengarkan isyarat tuan rumah dulu.",
+      "transliteration": "denGARkan I SYA RAT tuan RUMAH DULU.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Remove shoes when asked",
+      "indonesian": "Tolong lepas sepatu saat diminta.",
+      "transliteration": "TOlong lePAS SEpaTU SAAT diMINTA.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Invite others to join the dance",
+      "indonesian": "Ajak teman ikut menari bersama.",
+      "transliteration": "aKAK temAN iKUT meNARI ber SAMA.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Bring a batik for the occasion",
+      "indonesian": "Pakai batik, kalau ada kesempatan.",
+      "transliteration": "PAkai baTIK, kaLAU aDA kesemPA TAN.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Practice a short ceremonial bow",
+      "indonesian": "Lakukan sembah singkat saat momen penghormatan.",
+      "transliteration": "LAkuKAN SEMBAH SINGKAT SAAT MOmen penGHOR MATan.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Share a story after the meal",
+      "indonesian": "Ceritakan sedikit setelah makan bersama.",
+      "transliteration": "ceRItaKAN SEdiKIT SEtelah maKAN berSAMA.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Can we help tidy the hallway?",
+      "indonesian": "Bisa kita bantu merapikan lorong, ya?",
+      "transliteration": "BI sa KI ta BA ntu me ra pi kan lo rong YA",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Turn on the porch light, please.",
+      "indonesian": "Tolong nyalakan lampu teras, ya.",
+      "transliteration": "TO long nya la kan lam pu te ras YA",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Did you lock the front door?",
+      "indonesian": "Kamu sudah mengunci pintu depan?",
+      "transliteration": "ka MU su dah meng unci PIN tu de pan",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I’ll start the bath, okay?",
+      "indonesian": "Aku mulaiin mandi dulu, ya?",
+      "transliteration": "a ku mu la iN MAN di du lu YA",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Where’s the kettle? I need tea.",
+      "indonesian": "Kamu taruh teko mana, aku mau minum teh.",
+      "transliteration": "ka mu ta ruh te ko ma na a ku mau mi num teh",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Let’s make beds together now.",
+      "indonesian": "Yuk, kita rapikan tempat tidur bersama.",
+      "transliteration": "yuk ki ta ra pi kan tem pat TI dur ber sa ma",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Can I hang this coat here?",
+      "indonesian": "Boleh aku gantung jaket di sini?",
+      "transliteration": "bo leh a ku GAN tung ja ket di SI ni",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Is this price negotiable?",
+      "indonesian": "Apakah harga ini bisa ditawar?",
+      "transliteration": "ApaKAH HA RGA ini biSA DI TAWAR?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Does it come with warranty?",
+      "indonesian": "Apakah ini ada garansinya?",
+      "transliteration": "A PA kah i ni a da ga RAN si na?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Can I try it before buying?",
+      "indonesian": "Bisa dicoba dulu sebelum beli?",
+      "transliteration": "biSA di CO BA du LU se be LUM beLI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Do you have it in stock now?",
+      "indonesian": "Apa stoknya masih ada sekarang?",
+      "transliteration": "a PA STO KNYA ma SIH a da se KA rang?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "How long is the delivery estimate?",
+      "indonesian": "Kira kira pengirimannya berapa lama?",
+      "transliteration": "KI RA KI RA pen GIR I ma n ya ber PA la MA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Can I get it in gift wrap?",
+      "indonesian": "Bisa dibungkus kado?",
+      "transliteration": "bi SA di BU NGKUS ka DO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "What’s the refund process like?",
+      "indonesian": "Bagaimana proses pengembaliannya?",
+      "transliteration": "ba GAI ma na PRO ses pengemBAL I an ya?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Do you have honey for my latte?",
+      "indonesian": "Apakah Anda punya madu untuk latte saya?",
+      "transliteration": "Apakah Anda punya MADU untuk LATTE saya?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Could I get oat milk, please?",
+      "indonesian": "Bisa minta susu oat, ya?",
+      "transliteration": "Bisa minta SUSU oat, ya?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "What’s your freshest seasonal pie?",
+      "indonesian": "Apa pai musiman terfresh yang Anda punya?",
+      "transliteration": "Apa pai MUSIMAN TERFRESH yang Anda punya?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Can I get a to-go breakfast set?",
+      "indonesian": "Boleh dibungkus untuk sarapan, ya?",
+      "transliteration": "Boleh dibungkus untuk SARAPAN, ya?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Do you offer chocolate croissants too?",
+      "indonesian": "Anda punya croissant cokelat juga?",
+      "transliteration": "Anda punya croissant CO-kelat juga?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "How spicy are your savory fillings?",
+      "indonesian": "Isian gurih Anda pedasnya seberapa?",
+      "transliteration": "ISIAN gurih Anda PEDASnya SEBEGITU?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Can I try your house blend coffee?",
+      "indonesian": "Boleh saya cicipi kopi racikan andalan Anda?",
+      "transliteration": "Boleh saya CIPIpi KOpi RA-ci-kan an-da-lan Anda?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I’d like the menu in English, please.",
+      "indonesian": "Saya mau menunya dalam bahasa Inggris, boleh ya.",
+      "transliteration": "Saya MAU menu-nya da-lam BA-HA-sa InGGRIS, BO-leh ya.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "What options are gluten-free today?",
+      "indonesian": "Pilihan yang bebas gluten ada hari ini?",
+      "transliteration": "PI-li-han yang be-bas glu-ten a-da ha-ri I-ni?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Do you have a vegetarian main?",
+      "indonesian": "Ada menu utama vegetarian di sini?",
+      "transliteration": "A-da ME-nu u-ta-ma ve-ge-ta-ri-an di si-ni?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Is this dish allergen-free, please?",
+      "indonesian": "Apakah masakan ini bebas alergi, ya?",
+      "transliteration": "a-pa-kah ma-sa-kan i-ni be-bas alER-gi, ya?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Could I order at the bar?",
+      "indonesian": "Boleh pesan di bagian bar?",
+      "transliteration": "BO-leh pe-san di BA-gian bar?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I want to dine here tonight.",
+      "indonesian": "Saya ingin makan di tempat malam ini.",
+      "transliteration": "Saya iNgin ma-kan di tempat ma-lam I-ni.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Do you have fresh bread for this?",
+      "indonesian": "Ada roti segar untuk menu ini?",
+      "transliteration": "A-da ro-ti se-gAR un-tuk ME-nu i-ni?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I miss you, can we meet?",
+      "indonesian": "Aku kangen kamu, kita ketemu ya?",
+      "transliteration": "aku KANGEN kaMU, KIta KETEMU ya?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Your hand feels right in mine.",
+      "indonesian": "Tangan kamu terasa pas di tanganku.",
+      "transliteration": "tanGAN kaMU TERaSA pas di TANganku",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I want tonight to feel easy.",
+      "indonesian": "Aku mau malam ini terasa ringan dan mudah.",
+      "transliteration": "aku MAU maLAM iNi teRASA RIingan dan muDAH",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Tell me the story behind that.",
+      "indonesian": "Ceritain padaku, kenapa kamu suka itu?",
+      "transliteration": "ceRItaIN paDaku, KEnaPA kaMU SUka iTu?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Do you want dessert after this?",
+      "indonesian": "Kamu mau dessert dulu setelah ini?",
+      "transliteration": "KAmu mau desSERT DUlu seTELah iNi?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I’m smiling because of you.",
+      "indonesian": "Aku senyum terus karena kamu.",
+      "transliteration": "aku SEnum terus kaREna kaMU",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Let’s make plans, not just talk.",
+      "indonesian": "Yuk bikin rencana, jangan cuma ngobrol.",
+      "transliteration": "yuk BIkin renCAna, janGAN cuMA NGObol",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "We can take our time, really.",
+      "indonesian": "Kita bisa pelan-pelan saja, sungguh.",
+      "transliteration": "KITA bisa PELAN-peLAn saja, SUNGGUH.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I’ll stay calm while you sort it out.",
+      "indonesian": "Aku tetap tenang, sambil kamu bereskan.",
+      "transliteration": "A KU tetap TENANG, sam bil KA MU be RESkan.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Let’s wait, not react, just listen.",
+      "indonesian": "Kita tunggu dulu, jangan bereaksi, dengarkan.",
+      "transliteration": "KI TA tung GU dulu, jang AN be REAKSI, DENGARkan.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Give it a moment to sink in.",
+      "indonesian": "Kasih waktu sebentar, biar masuk.",
+      "transliteration": "KA SIh WAktu SEben tar, biAR ma SUK.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "It’s okay, we’ll revisit later.",
+      "indonesian": "Tidak apa-apa, nanti kita bahas lagi.",
+      "transliteration": "TI DAk apa-apa, NAN TI ki ta BA HAS la GI.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Stay steady, the next part comes soon.",
+      "indonesian": "Tenang dulu, bagian berikutnya segera datang.",
+      "transliteration": "te NANG DUlu, BAGIAN be RIkuTNYA se GEra daTANG.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "No rush, even silence is fine.",
+      "indonesian": "Santai saja, diam juga boleh.",
+      "transliteration": "SAN Tai sa JA, DIAM juGA bo LEH.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I sit with what is, softly.",
+      "indonesian": "Aku duduk bersama apa adanya, dengan lembut.",
+      "transliteration": "Aku DUDUK bersama apa adanya, dengan LEMBUT.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I release the need to control.",
+      "indonesian": "Aku lepaskan kebutuhan untuk mengontrol.",
+      "transliteration": "Aku LEPASKAN kebutuhan untuk MENGONTROL.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "My jaw unclenches, I feel safer.",
+      "indonesian": "Rahangku mengendur, aku merasa lebih aman.",
+      "transliteration": "RAhangku MENGENDUR, aku MERASA lebih AMAN.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I choose calm over drama today.",
+      "indonesian": "Aku memilih tenang daripada drama hari ini.",
+      "transliteration": "Aku MEMILIH tenang DARIPADA drama HARI ini.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I let emotions move through me.",
+      "indonesian": "Aku membiarkan emosi mengalir melewatiku.",
+      "transliteration": "Aku MEMBIARKAN EMOSI mengalir MELEWATIKU.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Quietly, I forgive myself again.",
+      "indonesian": "Dengan pelan, aku memaafkan diriku lagi.",
+      "transliteration": "Dengan PELAN, aku MEMAAFKAN diriku LAGI.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "I speak slower, my mind follows.",
+      "indonesian": "Aku bicara lebih pelan, pikiranku mengikuti.",
+      "transliteration": "Aku BICARA lebih PELAN, pikiranku MENGIKUTI.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T16:53:45.639813"
     }
   ],
-  "last_updated": "2026-12-23T16:54:29.390864"
+  "last_updated": "2026-12-24T16:53:45.639813"
 }
