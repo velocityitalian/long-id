@@ -34855,7 +34855,399 @@
       "transliteration": "Aku BICARA lebih PELAN, pikiranku MENGIKUTI.",
       "category": "Inner Peace",
       "generated_at": "2026-12-24T16:53:45.639813"
+    },
+    {
+      "english": "Show up, even when it's messy.",
+      "indonesian": "TETAP hadir meski semuanya masih berantakan.",
+      "transliteration": "TETAP HADIR MESKI SEMUANYA MASIH BERANTAKAN.",
+      "category": "Success",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Celebrate milestones, not just the finish.",
+      "indonesian": "Rayakan setiap capaian kecil, bukan hanya akhir.",
+      "transliteration": "RAYAKAN SETIAP CAPAIAN KECIL, BUKAN HANYA AKHIR.",
+      "category": "Success",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Keep promises to yourself first.",
+      "indonesian": "Utamakan menepati janji pada diri sendiri.",
+      "transliteration": "UTAMAKAN MENEPATI JANJI PADA DIRI SENDIRI.",
+      "category": "Success",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Treat your calendar like a contract.",
+      "indonesian": "Perlakukan kalendermu seperti kontrak.",
+      "transliteration": "PERLAKUKAN KALENDER-MU SEPERTI KONTRAK.",
+      "category": "Success",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Turn stress into a clear next step.",
+      "indonesian": "Ubah stres jadi langkah berikutnya yang jelas.",
+      "transliteration": "UBAH STRES JADI LANGKAH BERIKUTNYA YANG JELAS.",
+      "category": "Success",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Seek one mentor, then apply fast.",
+      "indonesian": "Cari satu mentor yang tepat, lalu praktikkan cepat.",
+      "transliteration": "CARI SATU MENTOR YANG TEPAT, LALU PRAKTIKKAN CEPAT.",
+      "category": "Success",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Choose the goal you can sustain.",
+      "indonesian": "Pilih tujuan yang bisa kamu pertahankan jangka panjang.",
+      "transliteration": "PILIH TUJUAN YANG BISA KAMU PERTAHANKAN JANGKA PANJANG.",
+      "category": "Success",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I have a high fever, please help",
+      "indonesian": "Saya demam tinggi, tolong bantu.",
+      "transliteration": "Saya de-MAM TING-GI, TOLONG BAN-TU.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "My throat is closing, I’m scared",
+      "indonesian": "Tenggorokan saya seperti menutup, saya takut.",
+      "transliteration": "TENG-GO-RO-KAN sa-ya SE-PER-ti me-NUTUP, sa-ya TAKUT.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "My child swallowed a pill, help",
+      "indonesian": "Anak saya menelan pil, tolong.",
+      "transliteration": "A-NAK sa-ya me-NE-LAN PIL, TOLONG.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I think I sprained my ankle",
+      "indonesian": "Sepertinya saya keseleo di pergelangan kaki.",
+      "transliteration": "se-Per-TIN-YA sa-ya KE-SE-LE-O di per-GE-LAN-GAN ka-ki.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "My knee is swelling after a fall",
+      "indonesian": "Lutut saya bengkak setelah jatuh.",
+      "transliteration": "LU-TUT sa-ya BEN-KAK se-TE-LAH JATUH.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I burned my hand, it hurts badly",
+      "indonesian": "Saya membakar tangan saya, sakit sekali.",
+      "transliteration": "SA-ya MEM-BA-KAR TAN-GAN sa-ya, SAKIT se-KA-LI.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Do you have sterile gauze, please",
+      "indonesian": "Anda punya kasa steril, tolong?",
+      "transliteration": "AN-DA pu-nya KA-SA STE-RIL, TOLONG?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Where can I get a SIM card?",
+      "indonesian": "Di mana saya bisa beli SIM card?",
+      "transliteration": "Di maNA saya biSA beli SIM card?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Is there a pharmacy in the terminal?",
+      "indonesian": "Apakah ada apotek di terminal ini?",
+      "transliteration": "ApaKAH aDA aPOtek di TERmiNAL iNI?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I need help with my e-ticket.",
+      "indonesian": "Saya butuh bantuan dengan e-ticket saya.",
+      "transliteration": "SAya buTUH banTUan deNGAN e-TIcket saYA.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Can I upgrade my seat here?",
+      "indonesian": "Bisa saya upgrade kursi di sini?",
+      "transliteration": "BiSA saYA uPGRAde KURsi di SIni?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I’m looking for the airline counter.",
+      "indonesian": "Saya cari loket maskapai penerbangan.",
+      "transliteration": "SAya caRI loKET maSKA pai peNERbanGAN.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Do you have free Wi-Fi, please?",
+      "indonesian": "Ada Wi-Fi gratis, ya?",
+      "transliteration": "aDA Wi-Fi GRA tis, ya?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I have extra luggage, can I add?",
+      "indonesian": "Saya membawa bagasi ekstra, bisa tambah berapa?",
+      "transliteration": "SAya memBAwa baGASI EKStra, biSA tamBAH beRApa?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I smile first, then everything feels easier.",
+      "indonesian": "Aku mulai dengan senyum, lalu semuanya terasa lebih mudah.",
+      "transliteration": "Aku mULai deNGan sENyum, lalu seMUAnya teRasa leBIH muDAH.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Today, I forgive the messy parts.",
+      "indonesian": "Hari ini, aku memaafkan bagian yang berantakan.",
+      "transliteration": "HaRI ini, aKu meMAafkan baGian yang beRAnTAkan.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I choose softness, even with myself.",
+      "indonesian": "Aku memilih kelembutan, bahkan pada diriku sendiri.",
+      "transliteration": "Aku meMILih keLEMbuTan, baHkan paDa diRIku seNDiRi.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I let one good thing be enough.",
+      "indonesian": "Aku membiarkan satu hal baik saja sudah cukup.",
+      "transliteration": "Aku memBIARkan saTu hal baIK saJA suDAH cuKUP.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I hold my own hand today.",
+      "indonesian": "Aku menggenggam tangan diriku hari ini.",
+      "transliteration": "Aku mengeGAM tangan diRIku haRI ini.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "A warm drink makes me feel safe.",
+      "indonesian": "Minuman hangat bikin aku merasa aman.",
+      "transliteration": "MiNUman hanGAT biKIN aKu meRasa aMAN.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I call a friend, just to share.",
+      "indonesian": "Aku menghubungi teman, cuma untuk berbagi.",
+      "transliteration": "Aku mengHUbuNGi teMan, cuMA unTuk berBAgi.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Brainstorm in silence, then share.",
+      "indonesian": "BermBIANSTORM dalam keheningan, lalu saling berbagi.",
+      "transliteration": "BermiANstorm dalam keheningan, lalu saling berbagi.",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Steal structure, not the content.",
+      "indonesian": "Curi struktur, bukan isinya.",
+      "transliteration": "Curi STRUKtur, bukan isinya.",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Change the audience, change the idea.",
+      "indonesian": "Ubah audiensnya, ubah idenya.",
+      "transliteration": "Ubah auDIENSnya, ubah iDENya.",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Start with the weird question.",
+      "indonesian": "Mulai dari pertanyaan yang aneh.",
+      "transliteration": "MuLAI dari perTAanya yang aNEH.",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Use one constraint from a friend.",
+      "indonesian": "Pakai satu batasan dari ide teman.",
+      "transliteration": "PAkai saTu baTASan dari iDE teMAn.",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Make a quick decision, then build.",
+      "indonesian": "Ambil keputusan cepat, lalu bangun.",
+      "transliteration": "AmBil kepuTUSan CEpat, lalu bangun.",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Draft a headline, then cut it down.",
+      "indonesian": "Tulis judul dulu, lalu pangkas lagi.",
+      "transliteration": "TULis JUdul duLu, lalu paNGkas laGI.",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Hi, can I reschedule my delivery?",
+      "indonesian": "Halo, boleh ubah jadwal pengantaran saya?",
+      "transliteration": "Halo, BOLEH ubah JADWAL pengantaran saya?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Please update my address in the system.",
+      "indonesian": "Tolong perbarui alamat saya di sistem.",
+      "transliteration": "Tolong PERBARUI alamat saya di SISTEM.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I need to change the delivery instructions.",
+      "indonesian": "Saya mau ubah petunjuk pengirimannya.",
+      "transliteration": "Saya MAU ubah PETUNJUK pengirimannya.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Are you calling from the delivery team?",
+      "indonesian": "Anda menelepon dari tim pengantaran?",
+      "transliteration": "Anda MENElepon dari TIM pengantaran?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Can you call me when it’s picked up?",
+      "indonesian": "Tolong telepon saya saat sudah dijemput.",
+      "transliteration": "Tolong TELEpon saya SAAT sudah dijemput.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I’m running late, please wait.",
+      "indonesian": "Saya terlambat, tolong tunggu dulu.",
+      "transliteration": "Saya TERlambat, tolong TUNGGU dulu.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "What’s the status of my refund?",
+      "indonesian": "Bagaimana status pengembalian dana saya?",
+      "transliteration": "Bagaimana STATUS pengembalian DANA saya?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Could you forward this email to me",
+      "indonesian": "Bisa tolong teruskan email ini ke saya",
+      "transliteration": "Bisa TOlong TERuskan EMAIL ini ke SAya",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I need to request a new badge",
+      "indonesian": "Saya perlu mengajukan kartu akses baru",
+      "transliteration": "SaYA perlu menGAjukan KARtu akSES baRU",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Where do I find the shared drive",
+      "indonesian": "Di mana saya bisa menemukan drive bersama",
+      "transliteration": "Di MAna saYA biSA meMENEukan DRIVE berSAMA",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Can we move this meeting to tomorrow",
+      "indonesian": "Bisa kita pindahkan rapat ini ke besok",
+      "transliteration": "BiSA kiTA PINdahkan raPAT ini ke beSOK",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I already sent the file, please check",
+      "indonesian": "Saya sudah mengirim file itu, tolong cek",
+      "transliteration": "SaYA suDAH meNGirim FILE itu, TOlong cek",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I want to update the client on progress",
+      "indonesian": "Saya ingin memberi update ke klien tentang progres",
+      "transliteration": "SaYA inGIN memBERi upDATE ke KLien tenTANG PROGres",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Please add your comments on the doc",
+      "indonesian": "Tolong tambahkan komentar Anda di dokumen itu",
+      "transliteration": "TOlong TAMbahkan koMENtar anDA di DOkuMEN itu",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I trade messages, then I rest",
+      "indonesian": "Aku tukar pesan sebentar, lalu aku istirahat",
+      "transliteration": "Aku tukar PE-sen se-ben-tar, lalu aku IS-ti-rahat",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "Tonight I cook with a timer",
+      "indonesian": "Malam ini aku masak pakai timer",
+      "transliteration": "Ma-lam i-ni aku ma-sak pa-kai TI-mer",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I make room for crossword mornings",
+      "indonesian": "Aku nyisihin waktu untuk teka-teki silang pagi",
+      "transliteration": "Aku nyi-si-hin WA-ktu un-tuk TE-ka-te-ki SI-lang pa-gi",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I journal quietly, just three lines",
+      "indonesian": "Aku menulis jurnal dengan tenang, tiga baris saja",
+      "transliteration": "Aku me-nu-lis JU-rnal de-ngan TE-nang, TI-ga BA-ris sa-ja",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I wash my car, slow and steady",
+      "indonesian": "Aku cuci mobil pelan, biar rapi",
+      "transliteration": "Aku cu-ci MO-bil pe-lan, bi-ar ra-pi",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I brew cold coffee and people-watch",
+      "indonesian": "Aku bikin kopi dingin, lalu ngeliatin orang",
+      "transliteration": "Aku bi-nin KO-pi DIN-gin, lalu nge-LA-tin o-rang",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T16:53:36.593568"
+    },
+    {
+      "english": "I watch short documentaries after dinner",
+      "indonesian": "Aku nonton dokumenter pendek habis makan malam",
+      "transliteration": "Aku NO-nton do-ku-men-ter PEN-dek ha-bis ma-kan ma-lam",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T16:53:36.593568"
     }
   ],
-  "last_updated": "2026-12-24T16:53:45.639813"
+  "last_updated": "2026-12-25T16:53:36.593568"
 }
