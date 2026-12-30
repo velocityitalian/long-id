@@ -1635,7 +1635,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-12-29"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-30"
     }
   ],
-  "last_updated": "2026-12-29T17:34:32.451567"
+  "last_updated": "2026-12-30T17:19:18.432782"
 }
