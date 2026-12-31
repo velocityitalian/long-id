@@ -37207,7 +37207,399 @@
       "transliteration": "Aku muLAi cuCI BEsok PAgi.",
       "category": "Family & Home",
       "generated_at": "2026-12-30T17:19:18.412769"
+    },
+    {
+      "english": "Do you accept debit cards only?",
+      "indonesian": "Apakah bisa bayar pakai kartu debit?",
+      "transliteration": "ApaKah biSA baYAR paKAI karTu deBIT?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Can I see the price tag clearly?",
+      "indonesian": "Boleh saya lihat label harga yang jelas?",
+      "transliteration": "BOleh saYA LIhat laBEL HARGa yang jeLAS?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Is there a discount for cash?",
+      "indonesian": "Ada potongan harga kalau bayar tunai?",
+      "transliteration": "A dA poToNGan harGA kaLau baYAR TU nai?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "What brands are included in this deal?",
+      "indonesian": "Brand apa saja yang ikut promo ini?",
+      "transliteration": "Brand apa saJA yang iKut proMO iNi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "How much for the bigger size?",
+      "indonesian": "Berapa harga untuk ukuran yang lebih besar?",
+      "transliteration": "BeRApa harGA unTuk uKURan yang leBIH beSAR?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Is this price for the set?",
+      "indonesian": "Harga ini untuk satu set atau per item?",
+      "transliteration": "HA rga iNi unTuk saTU set a tau per iTEM?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Do you charge extra for bags?",
+      "indonesian": "Kantongnya dikenakan biaya tambahan?",
+      "transliteration": "KAN tongnya diKEnakAN biaya TAMbahan?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Is the curry made fresh today?",
+      "indonesian": "Apakah kari ini dibuat fresh hari ini?",
+      "transliteration": "Apakah kaRI ini dibuat fresh HARI ini?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Can I get a glass of water?",
+      "indonesian": "Boleh saya minta air putih segelas?",
+      "transliteration": "BOleh saya minta air PUTIH segelas?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Do you have coconut milk drinks?",
+      "indonesian": "Ada minuman santan, ya?",
+      "transliteration": "Ada MINUMan santan, ya?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "What comes with the main dish?",
+      "indonesian": "Biasanya makanannya dapat apa saja?",
+      "transliteration": "Biasanya makananNya dapat apa SAJA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Can I see allergy information?",
+      "indonesian": "Bisa lihat info alerginya?",
+      "transliteration": "Bisa LIHAT info ALERGInya?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Do you offer refills for drinks?",
+      "indonesian": "Minumannya bisa tambah lagi?",
+      "transliteration": "MINUMan nya bisa TAMBAH lagi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Can I pay separately for meals?",
+      "indonesian": "Bisa bayar terpisah untuk masing-masing?",
+      "transliteration": "Bisa BAYAR terPISAH untuk masing-masing?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I think I fainted, where am I?",
+      "indonesian": "Saya pingsan, saya di mana sekarang?",
+      "transliteration": "SAya PINGSAN, SAya di MAna SEKARANG?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "My chest hurts, it won t stop.",
+      "indonesian": "Dada saya sakit, tidak berhenti-henti.",
+      "transliteration": "DAda SAya saKIT, tiDAK berHENTI-hENti.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I have burning pain in my chest.",
+      "indonesian": "Saya merasakan nyeri seperti terbakar di dada.",
+      "transliteration": "SAya merasaKAN nyeri seRUPA terBAKAR di DAda.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I am confused and can t think straight.",
+      "indonesian": "Saya bingung dan sulit berpikir jernih.",
+      "transliteration": "SAya BINgung dan SUlit berPIKIR JERNih.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I swallowed something dangerous, help me.",
+      "indonesian": "Saya menelan sesuatu yang berbahaya, tolong.",
+      "transliteration": "SAya menE laN SESuatu yang berBAHaya, TOLONG.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I m choking, I can t breathe.",
+      "indonesian": "Saya tersedak, saya tidak bisa bernapas.",
+      "transliteration": "SAya terseDAK, SAya tiDAK biSA berNApas.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Something flew into my eye, ow.",
+      "indonesian": "Ada yang masuk ke mata saya, sakit.",
+      "transliteration": "A da yang MASUk ke MAta SAya, SAKIT.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Hi, I need a new sign-in",
+      "indonesian": "Halo, saya butuh akses login baru.",
+      "transliteration": "HaLO, saYA butuh aKSES login BARU.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Where do I submit the timesheet?",
+      "indonesian": "Di mana saya menyerahkan timesheet saya?",
+      "transliteration": "Di MAna saYA meNYERaHkan timesheet saYA?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Can you approve this purchase order?",
+      "indonesian": "Bisa tolong setujui purchase order ini?",
+      "transliteration": "Bisa toLONG seTUJU i purchase order iNi?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I’m locked out of my account",
+      "indonesian": "Saya terkunci dari akun saya.",
+      "transliteration": "saYA TERkunCI dari aKUn saYA.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Do we have guest parking today?",
+      "indonesian": "Apakah hari ini ada parkir khusus tamu?",
+      "transliteration": "aPAkah HAri iNi aDA PARkir khuSUS taMU?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Could you print a stack for me?",
+      "indonesian": "Tolong print tumpukan dokumen ini untuk saya.",
+      "transliteration": "toLONG print tumPuKAN dokuMEN iNi unTuk saYA.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I need the office WiFi password",
+      "indonesian": "Saya butuh kata sandi WiFi kantor.",
+      "transliteration": "saYA buTUH kaTA SANdi WiFi kanTOR.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Hi, can you track my courier?",
+      "indonesian": "Halo, bisakah Anda lacak kurir saya?",
+      "transliteration": "Halo, BISA_kah Anda LACAK kurir saYA?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Can I change the delivery time?",
+      "indonesian": "Bisa saya ubah jam pengirimannya?",
+      "transliteration": "BI_sa saya uBAH jam pengiRIMan_nya?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Please call me, it s urgent.",
+      "indonesian": "Tolong telepon saya, ini mendesak.",
+      "transliteration": "Tolong TELEpon saYA, iNI menDEsak.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Do you have WiFi for this call?",
+      "indonesian": "Kalian bisa telepon pakai WiFi, ya?",
+      "transliteration": "KaLIAN biSA teLEpon paKAI WiFi, ya?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Can you send the tracking link again?",
+      "indonesian": "Bisakah Anda kirim ulang tautan lacaknya?",
+      "transliteration": "BI_sakah Anda KIrim uLANG tAUtan laCAKnya?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I need to add one more item.",
+      "indonesian": "Saya mau menambahkan satu barang lagi.",
+      "transliteration": "Saya mau menAMBAHkan saTU baRANG LAgi.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "My phone can t send SMS right now.",
+      "indonesian": "HP saya belum bisa mengirim SMS sekarang.",
+      "transliteration": "HP saYA beLUM biSA mengIRIM SMS seKARang.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Where are the check-in kiosks?",
+      "indonesian": "Di mana loket kios chek-in?",
+      "transliteration": "Di MA-na lo-KET kee-OSK chek-IN?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Can I get a paper boarding pass?",
+      "indonesian": "Bisakah saya cetak boarding pass kertas?",
+      "transliteration": "BI-sa-kah sa-ya CETAK BOR-ding pass KER-tas?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I need wheelchair assistance, please.",
+      "indonesian": "Saya butuh bantuan kursi roda, ya.",
+      "transliteration": "Sa-ya BU-tuh BAN-tuan KUR-si RO-da, ya.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "How do I reach my terminal?",
+      "indonesian": "Bagaimana cara menuju terminal saya?",
+      "transliteration": "BA-gaima-na ca-ra ME-nu-ju TER-mi-nal sa-ya?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Is there a direct shuttle to downtown?",
+      "indonesian": "Ada shuttle langsung ke pusat kota?",
+      "transliteration": "A-da SHUT-tle LAN-sung ke PU-sat KO-ta?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Where can I buy a transit ticket?",
+      "indonesian": "Di mana saya bisa beli tiket transit?",
+      "transliteration": "Di ma-na sa-ya bi-sa BE-li TI-ket TRANS-it?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "I need to buy more baggage weight.",
+      "indonesian": "Saya mau tambah berat bagasi, ya.",
+      "transliteration": "Sa-ya MAU TAM-bah BER-at ba-ga-si, ya.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Make plans, then keep moving",
+      "indonesian": "Buat rencana, lalu terus bergerak",
+      "transliteration": "bUAT rENcana, lalu tERUs bERgerak",
+      "category": "Success",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Consistency beats intensity, every single time",
+      "indonesian": "Konsistensi mengalahkan intensitas setiap saat",
+      "transliteration": "konsisTENSI mENGalahkan inTENsiTAS seTIAP saat",
+      "category": "Success",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Small effort, strong outcome",
+      "indonesian": "Usaha kecil, hasil besar",
+      "transliteration": "uSAha KECil, hASil bESAR",
+      "category": "Success",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Pick one skill and get better",
+      "indonesian": "Pilih satu keterampilan, tingkatkan terus",
+      "transliteration": "PIlih saTU keTERampiLan, tinGkatkan tERUs",
+      "category": "Success",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Turn waiting into momentum today",
+      "indonesian": "Ubah menunggu jadi momentum hari ini",
+      "transliteration": "uBAH menUNGgu jAdi momenTUM hAri iNI",
+      "category": "Success",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Deliver value, not explanations",
+      "indonesian": "Berikan manfaat, bukan banyak penjelasan",
+      "transliteration": "bERikan mAnfaat, buKAN baNYAK penJELasan",
+      "category": "Success",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Ask, then do what’s feasible",
+      "indonesian": "Tanya dulu, lalu lakukan yang paling mungkin",
+      "transliteration": "TANya dULu, lalu laKUkan yang palING MUNGkin",
+      "category": "Success",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Turn complaints into creative prompts",
+      "indonesian": "Ubah keluhan jadi pemicu kreativitas,",
+      "transliteration": "Ubah KELUHAN jadi PEMICU kreativitas,",
+      "category": "Creativity",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Make a map of what people miss",
+      "indonesian": "Buat peta tentang hal yang orang paling sering lewatkan,",
+      "transliteration": "Buat PEta tenTANG hal yang ORang paling seRING leWATkan,",
+      "category": "Creativity",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Design for one awkward moment today",
+      "indonesian": "Rancang untuk satu momen canggung yang kita alami hari ini,",
+      "transliteration": "Rancang unTUK saTU moMEN CAWANG yang kiTa aLAMI hari iNI,",
+      "category": "Creativity",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Practice creativity with a tiny remix",
+      "indonesian": "Latih kreativitas lewat remix kecil, tapi berani,",
+      "transliteration": "LaTIH kreAtiViTas leWAT reMIX KEcil, tapi beRANI,",
+      "category": "Creativity",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Try an idea without asking permission",
+      "indonesian": "Coba jalankan ide tanpa minta izin dulu,",
+      "transliteration": "COBA jaLANKan iDE tanpa MINta iZIN duLu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Collect three constraints from real life",
+      "indonesian": "Ambil tiga batasan dari kehidupan nyata,",
+      "transliteration": "AmBIL TIga baTASan dari keHIDuPan NYAta,",
+      "category": "Creativity",
+      "generated_at": "2026-12-31T17:32:43.953788"
+    },
+    {
+      "english": "Build one concept from a metaphor",
+      "indonesian": "Bangun satu konsep dari sebuah metafora,",
+      "transliteration": "BANGun saTU konSEP dari seBuah meTAfoRA,",
+      "category": "Creativity",
+      "generated_at": "2026-12-31T17:32:43.953788"
     }
   ],
-  "last_updated": "2026-12-30T17:19:18.412769"
+  "last_updated": "2026-12-31T17:32:43.953788"
 }

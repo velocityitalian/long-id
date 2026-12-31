@@ -1667,7 +1667,39 @@
     {
       "category": "Family & Home",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T17:19:18.432782"
+  "last_updated": "2026-12-31T17:32:43.978106"
 }
